@@ -2,7 +2,7 @@
 
 # FE model updating in Python
 
-Finite element (FE) model updating in Python by an example. The framework of sensitivity-based FE model updating is implemented in Python and validated through a simple numerical case study utilizing any release of the FE model program ABAQUS.
+Finite element (FE) model updating in Python by an example (test). The framework of sensitivity-based FE model updating is implemented in Python and validated through a simple numerical case study utilizing any release of the FE model program ABAQUS.
 
 Please cite both the original research paper which the code was developed for [1], and the code [2], if used for research purposes.
 
