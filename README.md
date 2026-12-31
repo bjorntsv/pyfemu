@@ -35,7 +35,7 @@ After installing, simply run *example_1_python.py* followed by *example_postproc
 FE model updating is performed by considering a simply supported beam. The files include:
 - Implementation of the *theoretical framework* of sensitivity-based FE model updating by perturbation analysis.
 - Demonstration of an *analysis framework*, or workflow setup, utilizing the FE model established directly in Python or the numerical FE model program ABAQUS.
-- [Description of a numerical case study](https://www.researchgate.net/publication/354380166_FE_model_updating_in_Python), including results for validation (defined by the previos release v2.0.1).
+- [Description of a numerical case study](https://www.researchgate.net/publication/354380166_FE_model_updating_in_Python), including results for validation (demonstrated for the previous release v2.0.1 using Abaqus).
 
 The easiest way to get into the use and understanding is to download and run the example files in the example folder.
  
