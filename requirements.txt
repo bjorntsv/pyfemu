@@ -1,0 +1,56 @@
+asttokens @ file:///C:/Users/task_177313515777345/croot/asttokens_1773135664785/work
+cloudpickle @ file:///C:/miniconda3/conda-bld/cloudpickle_1764930583045/work
+colorama @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/colorama_1729036581634/work
+comm @ file:///C:/miniconda3/conda-bld/comm_1763119281973/work
+contourpy @ file:///C:/miniconda3/conda-bld/contourpy_1763643940481/work
+cycler @ file:///C:/Users/task_176606794865467/croot/cycler_1766068048113/work
+debugpy @ file:///C:/miniconda3/conda-bld/debugpy_1762421658007/work
+decorator @ file:///C:/miniconda3/conda-bld/decorator_1757341249916/work
+et_xmlfile @ file:///C:/b/abs_b0ifp_j3js/croot/et_xmlfile_1756462499666/work
+executing @ file:///C:/miniconda3/conda-bld/executing_1757061255268/work
+fonttools @ file:///C:/Users/task_177425653248209/croot/fonttools_1774256605286/work
+ipykernel @ file:///C:/miniconda3/conda-bld/ipykernel_1762946092426/work
+ipython @ file:///C:/Users/task_177399614752993/croot/ipython_1773996240200/work
+ipython_pygments_lexers @ file:///C:/b/abs_b66hj1lo19/croot/ipython_pygments_lexers_1744753262043/work
+jedi @ file:///C:/b/abs_3a2kbnlclc/croot/jedi_1733987412687/work
+joblib @ file:///home/conda/feedstock_root/build_artifacts/joblib_1765794027227/work
+jupyter_client @ file:///C:/Users/task_176839910383316/croot/jupyter_client_1768399226683/work
+jupyter_core @ file:///C:/miniconda3/conda-bld/jupyter_core_1764588349507/work
+kiwisolver @ file:///C:/miniconda3/conda-bld/kiwisolver_1764159357446/work
+matplotlib==3.10.8
+matplotlib-inline @ file:///C:/miniconda3/conda-bld/matplotlib-inline_1762779276169/work
+mkl-service==2.5.2
+mkl_fft @ file:///C:/miniconda3/conda-bld/mkl_fft_1761592916781/work
+mkl_random @ file:///C:/miniconda3/conda-bld/mkl_random_1761593076691/work
+nest_asyncio @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/nest-asyncio_1729042999160/work
+numpy @ file:///C:/Users/task_177520887802784/croot/numpy_and_numpy_base_1775209354862/work/dist/numpy-2.4.4-cp313-cp313-win_amd64.whl#sha256=faa93b38413b3934449a258393556c0373b558a8f99822809141668eb5aa513a
+openpyxl @ file:///C:/b/abs_6cdczthntz/croot/openpyxl_1736371239628/work
+packaging==26.0
+pandas @ file:///C:/Users/task_177548021426374/croot/pandas_1775480314810/work
+parso @ file:///C:/miniconda3/conda-bld/parso_1762781952168/work
+pillow @ file:///C:/Users/task_177247540167737/croot/pillow_1772475505084/work
+platformdirs @ file:///C:/Users/task_177365232702842/croot/platformdirs_1773652999051/work
+prompt_toolkit @ file:///C:/miniconda3/conda-bld/prompt-toolkit_1761745018781/work
+psutil @ file:///C:/miniconda3/conda-bld/psutil_1761896538278/work
+pure_eval @ file:///C:/miniconda3/conda-bld/pure_eval_1757067099531/work
+Pygments @ file:///C:/Users/task_177512670754876/croot/pygments_1775127039781/work
+pyparsing @ file:///C:/miniconda3/conda-bld/pyparsing_1763974011379/work
+PyQt6==6.11.0
+PyQt6_sip @ file:///C:/Users/task_177582787610735/croot/pyqt-split_1775828388551/work/pyqt_sip
+python-dateutil @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/python-dateutil_1729038406576/work
+pywin32 @ file:///C:/b/abs_6c9w_vp9zi/croot/pywin32_1754670534373/work
+pyzmq @ file:///C:/miniconda3/conda-bld/pyzmq_1762375609051/work
+scikit-learn @ file:///D:/bld/bld/rattler-build_scikit-learn_1765801249/work/dist/scikit_learn-1.8.0-cp313-cp313-win_amd64.whl#sha256=f5403dcf26507d86725483c624138bf9fdc565c7eb8fc1ff730fdad53549860f
+scipy @ file:///C:/Users/task_177325334935125/croot/scipy_1773254245935/work/dist/scipy-1.17.1-cp313-cp313-win_amd64.whl#sha256=13f2464a25ec8fca4947421a14f81839acb55c44141d8f6a1f7baf42efef1f9f
+seaborn @ file:///C:/b/abs_0bv5x0ucxb/croot/seaborn_1749110315600/work
+setuptools==82.0.1
+sip @ file:///C:/Users/task_177080701331114/croot/sip_1770807606096/work
+six @ file:///C:/b/abs_149wuyuo1o/croot/six_1744271521515/work
+spyder-kernels @ file:///C:/Users/task_177515131935767/croot/spyder-kernels_1775151402065/work
+stack_data @ file:///C:/miniconda3/conda-bld/stack_data_1757067051197/work
+threadpoolctl @ file:///home/conda/feedstock_root/build_artifacts/threadpoolctl_1741878222898/work
+tornado @ file:///C:/Users/task_177430355453247/croot/tornado_1774303656987/work
+traitlets @ file:///C:/Users/dev-admin/perseverance-python-buildout/croot/traitlets_1729038154689/work
+tzdata @ file:///home/task_176829656558347/croot/python-tzdata_1768296637279/work
+wcwidth @ file:///C:/Users/task_176777896000262/croot/wcwidth_1767779216794/work
+wheel==0.46.3

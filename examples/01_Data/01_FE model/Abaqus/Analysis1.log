@@ -1,0 +1,22 @@
+Analysis initiated from SIMULIA established products
+Abaqus JOB Analysis1
+Abaqus 2022
+Abaqus License Manager checked out the following licenses:
+Abaqus/Foundation checked out 3 tokens from Flexnet server abaqus.lisens.ntnu.no.
+<601 out of 1000 licenses remain available>.
+Begin Analysis Input File Processor
+12/23/2026 9:54:31 AM
+Run pre.exe
+12/23/2026 9:54:35 AM
+End Analysis Input File Processor
+Begin Abaqus/Standard Analysis
+12/23/2026 9:54:35 AM
+Run standard.exe
+12/23/2026 9:54:39 AM
+End Abaqus/Standard Analysis
+Begin SIM Wrap-up
+12/23/2026 9:54:41 AM
+Run SMASimUtility.exe
+12/23/2026 9:54:41 AM
+End SIM Wrap-up
+Abaqus JOB Analysis1 COMPLETED

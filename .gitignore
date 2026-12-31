@@ -1,5 +1,8 @@
 # Folders (distribution / packaging)
+.vscode/
 01_Miscellaneous/
+02_FEM updating/
+pyfemu.egg-info/
 delete/
 
 # Specific files
