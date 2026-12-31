@@ -15,7 +15,7 @@ setup(
       long_description = long_description,
       long_description_content_type = 'text/markdown',
       url = 'https://github.com/bjorntsv/pyfemu',
-      #download_url = '',
+      download_url = 'https://github.com/bjorntsv/pyfemu/archive/refs/tags/v3.0.1.tar.gz',
       keywords = ['abaqus', 'finite element analysis', 'model updating', 'optimization', 'structural engineering'],
       packages=find_packages(include=['pyfemu', 'pyfemu.*']),
       classifiers = [

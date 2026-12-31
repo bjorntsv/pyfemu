@@ -2,6 +2,8 @@
 .vscode/
 01_Miscellaneous/
 02_FEM updating/
+build/
+dist/
 pyfemu.egg-info/
 delete/
 
