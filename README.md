@@ -9,7 +9,7 @@ Please cite both the original research paper which the code was developed for [1
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19333654.svg)](https://doi.org/10.5281/zenodo.19333654)
 
 ## Installation
-Install via the Python Package Indeck PyPI
+Install via PyPI:
 
 ```
 pip install pyfemu
@@ -18,7 +18,7 @@ pip install pyfemu
 or install directly by downloading or cloning/forking the repository.
 
 # Quick start
-Access all the features of the pyfemu package by installing and importing the package:
+Access all the features of the pyfemu package after installing by importing the package:
 
 ```
 from pyfemu import structures, optimize, postprocessing
